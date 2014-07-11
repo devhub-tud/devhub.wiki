@@ -28,8 +28,18 @@ add a tag from devhub, to help students who don't understand pushing
 
 date with commit. (date of push, versus local time on commit)
 
+merging / splitting groups, moving users between groups.
+
 # Long term possibilities
 
 Pull requests
+
+# Deployment
+
+Admin manual
+
+Killing failed builds
+
+Build server status monitoring and possibility to kill jobs.
 
 
