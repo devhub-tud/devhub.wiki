@@ -4,8 +4,6 @@ This page describes some of the issues we want to tackle in the near future.
 
 ## Small Issues 
 
-* Display commits of one branch instead of all commits.
-* Syntax highlighting language based on the file extension.
 * Display full commit description and title consistently in interface.
 * Add a breadcrumb trail to allow users to easily go back to the selected group page.
 * Certain tags can include changes in a commit, but do not trigger a build.
