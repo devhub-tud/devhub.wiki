@@ -16,7 +16,7 @@ This page describes some of the issues we want to tackle in the near future.
 * Historic trends on number of checkstyle warnings, junit results, coverage results, pmd, etc.
 * `mvn site` on e.g., just the tags for grading purposes.
 * Add a tag using the web-interface, to help students who don't understand pushing.
-* Display a date for commits and pushes.
+* Display a date for ~~commits~~ and pushes.
 * Allow assistants to merge / split groups, and move students between groups.
 
 # Long term possibilities
