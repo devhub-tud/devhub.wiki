@@ -19,10 +19,6 @@ This page describes some of the issues we want to tackle in the near future.
 * Display a date for ~~commits~~ and pushes.
 * Allow assistants to merge / split groups, and move students between groups.
 
-# Long term possibilities
-
-* Pull requests
-
 # Admin panel
 
 * Write admin/deployment manual.
@@ -30,3 +26,11 @@ This page describes some of the issues we want to tackle in the near future.
 * Notify admins when build queues get stuck.
 * Maven repository
 
+# Key Performance Indicators
+
+* Provide overview of KPIs such as number of commits, coverage, number of test cases, percentage of passing builds, etc.
+
+# Off site usage
+
+* At this moment: Deployment via Vagrant relatively easy.
+* Authentication is presently based on university-specific LDAP server. This already is configurable, but there is no account management page / way to create a user. Another possibility is to setup a separate LDAP server.
