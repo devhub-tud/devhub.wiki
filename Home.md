@@ -28,5 +28,5 @@ This page describes some of the issues we want to tackle in the near future.
 * Write admin/deployment manual.
 * Allow admin to kill stuck builds.
 * Notify admins when build queues get stuck.
-
+* Maven repository
 
