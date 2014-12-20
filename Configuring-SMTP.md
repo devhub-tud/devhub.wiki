@@ -17,5 +17,3 @@ smtp-server.origin = no-reply@devhub.ewi.tudelft.nl
 # smtp-server.user = <username> 
 # smtp-server.pass = <password>
 ```
-
-These properties are equivalent to the [javax.mail](https://javamail.java.net/nonav/docs/api/com/sun/mail/smtp/package-summary.html) properties.
