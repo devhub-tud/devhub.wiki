@@ -27,3 +27,6 @@ You can quickly set up an LDAP server using [Docker](https://github.com/nicksten
 **I want to learn more about LDAP**
 
 When you want to learn more about LDAP, have a look at the [wiki](http://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) page. 
+
+**Important notes**
+* Currently it is required for a user to be logged in once before another user can add him to a group
