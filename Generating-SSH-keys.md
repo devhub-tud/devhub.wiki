@@ -1,0 +1,73 @@
+*This manual is largely based on the [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys) Github page.*
+
+For the course you will need to work with Git. To identify you with the Git server, you should set up an SSH key.The steps below will walk you through generating an SSH key and adding the public key to your DevHub account.
+
+## Step 1: Get the tools
+You will need to install Git. Follow the steps below for your operating system. You are allowed to use other Git clients  for the labwork, but we will not help you to set up Git for these clients.
+
+### Windows
+Please install [Git Bash](http://git-scm.com/downloads). If you want to use Powershell instead of Mingw, it is recommended to install with the Powershell extensions enabled, so the commands used in this manual will work on your terminal.
+
+### OSX
+Git is included in the XCode [Command Line Tools](https://developer.apple.com/library/ios/technotes/tn2339/_index.html). Open a terminal and run `git` to see if Git is installed. If not, the system will prompt you to install Git.
+
+### Linux
+Open a terminal and install Git using the package manager of your preference, for example: `apt-get install git`.
+
+## Step 2: Check for SSH keys
+Open a terminal and run the following command:
+
+```sh
+ls -l ~/.ssh
+```
+
+If the directory contains a file named `id_rsa.pub` you do not have to set up a new SSH key.
+
+### Generating SSH keys
+Open a terminal and run the following commands:
+
+```sh
+ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
+```
+
+> If you are using Git Bash, turn on ssh-agent:
+```sh
+ssh-agent -s
+```
+
+> If you are using another terminal prompt, such as msysgit, turn on ssh-agent:
+```sh
+eval $(ssh-agent -s)
+```
+
+Add your generated SSH key to the ssh-agent:
+```sh
+ssh-add ~/.ssh/id_rsa
+```
+
+## Step 3: Add SSH key to Devhub
+Copy the file contents of the public key to the clipboard:
+```sh
+clip < ~/.ssh/id_rsa.pub # Windows
+pbcopy < ~/.ssh/id_rsa.pub # OSX 
+sudo apt-get install xclip && xclip -sel clip < ~/.ssh/id_rsa.pub # Linux
+```
+
+- Login to Devhub and click go To *Account*.
+- Click *Setup new SSH key*. 
+- Give the SSH key a name, for example: *My Laptop*
+- Paste the key contents to the public SSH key field
+- Click *Add SSH key*
+
+## Step 4: Configure Git
+Now that you have Git on your system, you’ll want to do a few things to customize your Git environment. The first thing you should do when you install Git is to set your user name and e-mail address. This is important because every Git commit uses this information, and it’s immutably baked into the commits you start creating.
+
+```sh
+git config --global user.name "John Doe"
+git config --global user.email <your_name>@student.tudelft.nl
+```
+
+## Step 5: Clone the repository
+- Go to *Courses* and click the current course
+- Copy the Git clone url from the page (`git clone ssh://git@devhub.ewi.tudelft.nl/courses/ti1705/group-1`)
+- Execute the command in a terminal
