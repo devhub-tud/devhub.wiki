@@ -56,7 +56,7 @@ sudo apt-get install xclip && xclip -sel clip < ~/.ssh/id_rsa.pub # Linux
 - Login to Devhub and click go To *Account*.
 - Click *Setup new SSH key*. 
 - Give the SSH key a name, for example: *My Laptop*
-- Paste the key contents to the public SSH key field
+- Paste the key contents to the public SSH key field **NOTE** *do not add spaces or new lines to the content**
 - Click *Add SSH key*
 
 ## Step 4: Configure Git
