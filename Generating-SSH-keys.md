@@ -32,7 +32,7 @@ ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
 
 > If you are using Git Bash, turn on ssh-agent:
 ```sh
-ssh-agent -s
+eval `ssh-agent -s`
 ```
 
 > If you are using another terminal prompt, such as msysgit, turn on ssh-agent:
