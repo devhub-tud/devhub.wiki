@@ -14,17 +14,17 @@ This page describes some of the issues we want to tackle in the near future.
 * ~~Comments / discussion on a tag.~~
 * ~~In-line comments in diffs / code.~~
 * Historic trends on number of checkstyle warnings, junit results, coverage results, pmd, etc.
-* `mvn site` on e.g., just the tags for grading purposes.
-* Add a tag using the web-interface, to help students who don't understand pushing.
+* ~~`mvn site` on e.g., just the tags for grading purposes.~~
+* ~~Add a tag using the web-interface, to help students who don't understand pushing.~~
 * Display a date for ~~commits~~ and pushes.
 * Allow assistants to merge / split groups, and move students between groups.
 
 # Admin panel
 
-* Write admin/deployment manual.
-* Allow admin to kill stuck builds.
-* Notify admins when build queues get stuck.
-* Maven repository
+* ~~Write admin/deployment manual.~~
+* ~~Allow admin to kill stuck builds.~~
+* ~~Notify admins when build queues get stuck.~~
+* ~~Maven repository~~
 
 # Key Performance Indicators
 
