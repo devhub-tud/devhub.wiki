@@ -75,3 +75,12 @@ git config --global user.email <your_name>@student.tudelft.nl
 - Copy the Git clone url from the page and execute it in the terminal. It will look something like this: `git clone ssh://git@devhub.ewi.tudelft.nl/courses/ti1705/group-<Your group number>`
 - If you get a connection time out, you probably did one or more of the steps above wrong.
 - **WARNING: If you try to clone incorrectly more than 5 times, you will be blocked for an hour**
+
+### Step 6 (Optional): Adding the project to SourceTree
+
+- Click _Clone / New_ in SourceTree
+- Click _Add Working Copy_ and add the repository via ...
+- Click _Options_ under the Tools tab (Top bar) in SourceTree
+- Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH
+- The field above should probably have changed to the correct rsa key. If you decided to change the name of the rsa key, you should change it to the correct key.
+- Good luck!
