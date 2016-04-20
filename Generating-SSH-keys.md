@@ -21,7 +21,7 @@ Open a terminal and run the following command:
 ls -l ~/.ssh
 ```
 
-If the directory contains a file named `id_rsa.pub` you do not have to set up a new SSH key.
+If the directory contains a file named `id_rsa.pub` you do not have to set up a new SSH key and you can go to step 3.
 
 ### Generating SSH keys
 Open a terminal and run the following commands:
@@ -29,6 +29,8 @@ Open a terminal and run the following commands:
 ```sh
 ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
 ```
+
+And press "*Enter*" 3 times, as we want to use the standard name without a password
 
 > If you are using Git Bash, turn on ssh-agent:
 ```sh
@@ -44,6 +46,7 @@ Add your generated SSH key to the ssh-agent:
 ```sh
 ssh-add ~/.ssh/id_rsa
 ```
+If you get the error that your ssh agent is not running, you a have to enable it. (See above)
 
 ## Step 3: Add SSH key to Devhub
 Copy the file contents of the public key to the clipboard:
@@ -69,5 +72,6 @@ git config --global user.email <your_name>@student.tudelft.nl
 
 ## Step 5: Clone the repository
 - Go to *Courses* and click the current course
-- Copy the Git clone url from the page (`git clone ssh://git@devhub.ewi.tudelft.nl/courses/ti1705/group-1`)
-- Execute the command in a terminal
+- Copy the Git clone url from the page and execute it in the terminal. It will look something like this: `git clone ssh://git@devhub.ewi.tudelft.nl/courses/ti1705/group-<Your group number>`
+- If you get a connection time out, you probably did one or more of the steps above wrong.
+- **WARNING: If you try to clone incorrectly more than 5 times, you will be blocked for an hour**
