@@ -15,7 +15,7 @@ Git is included in the XCode [Command Line Tools](https://developer.apple.com/li
 Open a terminal and install Git using the package manager of your preference, for example: `apt-get install git`.
 
 ## Step 2: Check for SSH keys
-Open a terminal and run the following command:
+Open a terminal (we highly recommmend `Git Bash` for windows) and run the following command:
 
 ```sh
 ls -l ~/.ssh
@@ -32,14 +32,10 @@ ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
 
 And press "*Enter*" 3 times, as we want to use the standard name without a password
 
-> If you are using Git Bash, turn on ssh-agent:
+> Turn on your on ssh-agent:
 ```sh
-eval `ssh-agent -s`
-```
-
-> If you are using another terminal prompt, such as msysgit, turn on ssh-agent:
-```sh
-eval $(ssh-agent -s)
+eval `ssh-agent -s` # Windows (Git Bash)
+eval $(ssh-agent -s) # Linux, Mac or Windows with (msysgit)
 ```
 
 Add your generated SSH key to the ssh-agent:
@@ -66,7 +62,7 @@ sudo apt-get install xclip && xclip -sel clip < ~/.ssh/id_rsa.pub # Linux
 Now that you have Git on your system, you’ll want to do a few things to customize your Git environment. The first thing you should do when you install Git is to set your user name and e-mail address. This is important because every Git commit uses this information, and it’s immutably baked into the commits you start creating.
 
 ```sh
-git config --global user.name "John Doe"
+git config --global user.name "<your name>"
 git config --global user.email <your_name>@student.tudelft.nl
 ```
 
@@ -74,6 +70,7 @@ git config --global user.email <your_name>@student.tudelft.nl
 - Go to *Courses* and click the current course
 - Copy the Git clone url from the page and execute it in the terminal. It will look something like this: `git clone ssh://git@devhub.ewi.tudelft.nl/courses/ti1706/1617/group-<Your group number>`
 - If you get a connection time out, you probably did one or more of the steps above wrong.
+- If it asks you for a password, you probably did one or more of the steps above wrong.
 - **WARNING: If you try to clone incorrectly more than 5 times, you will be blocked for an hour**
 
 ### Step 6 (Optional): Adding the project to SourceTree
@@ -81,6 +78,6 @@ git config --global user.email <your_name>@student.tudelft.nl
 - Click _Clone / New_ in SourceTree
 - Click _Add Working Copy_ and add the repository via ...
 - Click _Options_ under the Tools tab (Top bar) in SourceTree
-- Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH
+- Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH (Not needed on mac)
 - The field above should probably have changed to the correct rsa key. If you decided to change the name of the rsa key, you should change it to the correct key.
 - Good luck!
