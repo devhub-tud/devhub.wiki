@@ -20,7 +20,7 @@ Open a terminal (we highly recommmend `Git Bash` for windows) and run the follow
 ```sh
 ls -l ~/.ssh
 ```
-
+If you get an error: `No such file or directory` continue with the steps  
 If the directory contains a file named `id_rsa.pub` you do not have to set up a new SSH key and you can go to step 3.
 
 ### Generating SSH keys
@@ -33,12 +33,14 @@ ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
 And press "*Enter*" 3 times, as we want to use the standard name without a password
 
 ### Turn on your on ssh-agent:
+Run the following command:
 ```sh
 eval `ssh-agent -s` # Windows (Git Bash) (make sure you use ` characters)
 eval $(ssh-agent -s) # Linux, Mac or Windows with (msysgit)
 ```
 
 ### Add your generated SSH key to the ssh-agent:
+Run the following command:
 ```sh
 ssh-add ~/.ssh/id_rsa
 ```
@@ -81,3 +83,11 @@ git config --global user.email <your_name>@student.tudelft.nl
 - Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH (Not needed on mac)
 - The field above should probably have changed to the correct rsa key. If you decided to change the name of the rsa key, you should change it to the correct key.
 - Good luck!
+
+### Step 7 (Optional): Automatically import your credentials when opening git bash (Only for Windows)
+
+- Open Git Bash
+- Run the following command:
+<pre>
+  printf "eval \`ssh-agent -s\`\nssh-add ~/.ssh/id_rsa" >> ~/.bashrc
+<pre/>
