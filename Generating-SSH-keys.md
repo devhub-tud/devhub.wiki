@@ -34,7 +34,7 @@ And press "*Enter*" 3 times, as we want to use the standard name without a passw
 
 ### Turn on your on ssh-agent:
 ```sh
-eval `ssh-agent -s` # Windows (Git Bash)
+eval `ssh-agent -s` # Windows (Git Bash) (make sure you use ` characters)
 eval $(ssh-agent -s) # Linux, Mac or Windows with (msysgit)
 ```
 
