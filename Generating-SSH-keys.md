@@ -32,13 +32,13 @@ ssh-keygen -t rsa -C "<your_name>@student.tudelft.nl"
 
 And press "*Enter*" 3 times, as we want to use the standard name without a password
 
-> Turn on your on ssh-agent:
+### Turn on your on ssh-agent:
 ```sh
 eval `ssh-agent -s` # Windows (Git Bash)
 eval $(ssh-agent -s) # Linux, Mac or Windows with (msysgit)
 ```
 
-Add your generated SSH key to the ssh-agent:
+### Add your generated SSH key to the ssh-agent:
 ```sh
 ssh-add ~/.ssh/id_rsa
 ```
