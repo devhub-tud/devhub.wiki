@@ -42,7 +42,7 @@ eval $(ssh-agent -s) # Linux, Mac or Windows with (msysgit)
 ```sh
 ssh-add ~/.ssh/id_rsa
 ```
-If you get the error that your ssh agent is not running, you a have to enable it. (See above)
+If you get the error "Could not open a connection to your authentication agent", you a have to enable it. (See above)
 
 ## Step 3: Add SSH key to Devhub
 Copy the file contents of the public key to the clipboard:
