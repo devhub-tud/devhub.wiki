@@ -78,7 +78,7 @@ git config --global user.email <your_name>@student.tudelft.nl
 - Click _Clone / New_ in SourceTree
 - Click _Add Working Copy_ and add the repository via ...
 - Click _Options_ under the Tools tab (Top bar) in SourceTree
-- Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH (Not needed on mac)
+- Under **SSH Client Configurations** the SSH Client is probably: PuTTY / Plink. Change this to OpenSSH (This step is not needed on mac)
 - The field above should probably have changed to the correct rsa key. If you decided to change the name of the rsa key, you should change it to the correct key.
 - Good luck!
 
